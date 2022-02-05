@@ -15,6 +15,10 @@ Join the github website (here) and file an Issue here: LINK
 - https://linktr.ee/macrobius
 - https://linktr.ee/phoron
 
+**I've heard there is some kind of social media website called 'Kitsap'**
+
+Ayup.  It's at http://kitsap.whigdev.com ... dead as a doornail *wink* *wink* don't bother to join.
+
 **I've heard that Macrobius/Theodosius has lots of links.  Where are they?**
 
 Try here first: https://github.com/macrobius/Encyclopedia/wiki
