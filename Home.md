@@ -37,6 +37,8 @@ The project relies heavily on pURLs (persistent URLs) which are documented here 
 
 You found this most likely via this paste:  PASTEBIN LINK
 
+Recovery instructions might be here, in that eventually, or try the linktr.ee above.
+
 https://purl.archive.org/domain/cic
 
 
