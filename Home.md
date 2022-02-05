@@ -11,6 +11,8 @@ This is the wiki portal for Circle of Crust.
 
 **What is KitsapSearch?**  It is a project to create a search engine for the Circle of Crust.  It is also an umbrella project
 
+**What is going on with this KitsapSearch / Whigdev / Circle of Crust thing?**
+
 You can find current Projects and Milestones for KitsapSearch here:
 
 LINKS NEEDED
