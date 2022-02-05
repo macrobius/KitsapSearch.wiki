@@ -41,7 +41,7 @@ The project relies heavily on pURLs (persistent URLs) which are documented here 
 
 **Github Nuked All This Shit In a Pique of Social Virtue... What Can I do?**
 
-You found this most likely via this paste:  PASTEBIN LINK
+You found this most likely via this paste:  https://pastebin.com/raw/QtM1r3wC
 
 Recovery instructions might be here, in that eventually, or try the linktr.ee above.
 
