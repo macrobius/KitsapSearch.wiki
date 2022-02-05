@@ -8,7 +8,7 @@ http://whigdev.com/white/index.php?forums/history-of-the-crust.14/
 
 **Something Crustacean Doesn't Work for me... what can I do?**
 
-Join the github website (here) and file an Issue here: LINK
+Join the github website (here) and file an Issue here: https://github.com/macrobius/KitsapSearch/issues
 
 **How can I get in contact with the CofC?**
 
