@@ -43,7 +43,7 @@ The project relies heavily on pURLs (persistent URLs) which are documented here 
 
 You found this most likely via this paste:  https://pastebin.com/raw/QtM1r3wC
 
-Recovery instructions might be here, in that eventually, or try the linktr.ee above.
+Recovery instructions might be here, in that eventuality, or try the linktr.ee above.
 
 https://purl.archive.org/domain/cic
 
