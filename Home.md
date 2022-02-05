@@ -21,7 +21,7 @@ Try here first: https://github.com/macrobius/Encyclopedia/wiki
 
 **What is KitsapSearch?**  
 
-It is a project to create a search engine for the Circle of Crust.  It is also an umbrella project for other things -- look at the Projects page
+It is a project to create a search engine for the Circle of Crust.  It is also an umbrella project for other things -- look at the Projects page 
 
 **What is going on with this KitsapSearch / Whigdev / Circle of Crust thing?**
 
