@@ -9,4 +9,12 @@ How can I get in contact with the CofC?
 https://linktr.ee/macrobius
 https://linktr.ee/phoron
 
+What is KitsapSearch?  It is a project to create a search engine for the Circle of Crust.  It is also an umbrella project
+
+You can find current projects and Milestones here:
+
+LINKS NEEDED
+
+The project relies heavily on pURLs (persistent URLs) which are documented here and resolved via archive dot org: https://purl.archive.org/domain_search?q=uploader%3A%28theodosiusenator%40gmail.com%29
+
 
