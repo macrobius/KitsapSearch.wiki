@@ -19,6 +19,8 @@ Join the github website (here) and file an Issue here: LINK
 
 Ayup.  It's at http://kitsap.whigdev.com ... dead as a doornail *wink* *wink* don't bother to join.
 
+You might want to see if there are any substacks or subreddits you could join though... http://kitsap.whigdev.com/substack
+
 **I've heard that Macrobius/Theodosius has lots of links.  Where are they?**
 
 Try here first: https://github.com/macrobius/Encyclopedia/wiki
