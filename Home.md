@@ -2,14 +2,22 @@ Welcome to the KitsapSearch wiki!
 
 This is the wiki portal for Circle of Crust.
 
-**What is that?**  http://whigdev.com/white/index.php?forums/history-of-the-crust.14/
+**What is that?**  
+
+http://whigdev.com/white/index.php?forums/history-of-the-crust.14/
+
+**Something Crustacean Doesn't Work for me... what can I do?**
+
+Join the github website (here) and file an Issue here: LINK
 
 **How can I get in contact with the CofC?**
 
 - https://linktr.ee/macrobius
 - https://linktr.ee/phoron
 
-**What is KitsapSearch?**  It is a project to create a search engine for the Circle of Crust.  It is also an umbrella project
+**What is KitsapSearch?**  
+
+It is a project to create a search engine for the Circle of Crust.  It is also an umbrella project for other things -- look at the Projects page
 
 **What is going on with this KitsapSearch / Whigdev / Circle of Crust thing?**
 
