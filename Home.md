@@ -33,4 +33,10 @@ LINKS NEEDED
 
 The project relies heavily on pURLs (persistent URLs) which are documented here and resolved via archive dot org: https://purl.archive.org/domain_search?q=uploader%3A%28theodosiusenator%40gmail.com%29
 
+**Github Nuked All This Shit In a Pique of Social Virtual... What Can I do?**
+
+You found this most likely via this paste:  PASTEBIN LINK
+
+https://purl.archive.org/domain/cic
+
 
