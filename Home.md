@@ -15,6 +15,10 @@ Join the github website (here) and file an Issue here: LINK
 - https://linktr.ee/macrobius
 - https://linktr.ee/phoron
 
+**I've heard that Macrobius/Theodosius has lots of links.  Where are they?**
+
+Try here first: https://github.com/macrobius/Encyclopedia/wiki
+
 **What is KitsapSearch?**  
 
 It is a project to create a search engine for the Circle of Crust.  It is also an umbrella project for other things -- look at the Projects page
