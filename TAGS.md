@@ -1,4 +1,4 @@
-[TAGS Thesaurus TBD] and https://github.com/macrobius/KitsapSearch/wiki/TERMDEX
+[TAGS Thesaurus TBD] and [TERMDEX](https://github.com/macrobius/KitsapSearch/wiki/TERMDEX)
 
 Map these to DIMEFIL, ASCOPE, PESTR (Environmental analysis including PMESII-PT)
 
