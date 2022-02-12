@@ -15,7 +15,7 @@
 - 15 Sport
 - 16 Unrest, Conflict, and War #MOPS #PTER #PART #PINS
 - 17 Weather
-- 18 GEOINT:  See:
+- 18 GEOINT:  See: [Geographic Regions](https://github.com/macrobius/KitsapSearch/wiki/Geopolitical-Regions) [Country Codes](https://github.com/macrobius/KitsapSearch/wiki/Geopolitical-Regions)
 
 
 
