@@ -6,10 +6,10 @@
 - 6 Environmental Issue #SENV
 - 7 Health #TBIO #SWEL #SHLH
 - 8 Human Interest
-- 9
-- 10
-- 11
-- 12
+- 9 Labour
+- 10 Lifestyle and Leisure
+- 11 Politics
+- 12 Religion and Belief
 - 13
 - 14
 - 15
@@ -520,4 +520,201 @@ Company information (4.16) has 50+ data elements related to specifics of a busin
 8.6.1 486 3 record
 8.7 487 imperial and royal matters
 8.8 488 plant
+
+9 489 1 labour
+GUIDANCE: This topic is also used for Qanon-related and specific materials.
+9.1 490 apprentices
+9.2 491 collective contract
+9.2.1 492 3 contract issues - wages
+9.2.2 493 3 contract issues - healthcare
+9.2.3 494 3 contract issue - work rules
+9.3 495 employment
+9.3.1 496 3 labour market
+9.3.2 497 3 job layoffs
+9.3.3 498 3 child labour
+9.3.4 499 3 occupations
+9.4 500 labour dispute
+9.5 501 labour legislation
+9.6 502 retirement
+9.7 503 retraining
+9.8 504 strike
+9.9 505 unemployment
+9.10 506 unions
+9.11 507 wage and pension
+9.11.1 508 3 employee benefits
+9.11.2 509 3 social security
+9.12 510 work relations
+9.13 511 health and safety at work
+9.14 512 advanced training
+9.15 513 employer
+9.16 514 employee
+
+10 515 1 lifestyle and leisure
+10.1 516 game
+10.1.1 517 3 go
+10.1.2 518 3 chess
+10.1.3 519 3 bridge
+10.1.4 520 3 shogi
+10.2 521 gaming and lottery
+10.3 522 gastronomy
+10.3.1 523 3 organic foods
+10.4 524 hobby
+10.4.1 525 3 DIY
+10.4.2 526 3 shopping
+10.4.3 527 3 gardening
+10.5 528 holiday or vacation
+10.6 529 tourism
+10.7 530 travel and commuting
+10.7.1 531 3 traffic
+10.8 532 club and association
+10.9 533 lifestyle (house and home)
+10.10 534 leisure (general)
+10.11 535 pubilc holiday
+10.12 536 fishing
+10.13 537 auto trends
+10.14 538 adventure
+10.15 539 beauty
+10.16 540 consumer issue
+10.17 541 wedding
+
+11 542 1 politics
+11.1 543 defence
+11.1.1 544 3 veterans affairs
+11.1.2 545 3 national security
+11.1.3 546 3 security measures
+11.1.4 547 3 armed forces
+11.1.5 548 3 military equipment
+11.1.6 549 3 firearms
+11.1.7 550 3 biological and chemical weapons
+11.1.8 551 3 missile systems
+11.1.9 552 3 nuclear weapons
+11.2 553 diplomacy
+11.2.1 554 3 summit
+11.2.2 555 3 international relations
+11.2.3 556 3 peace negotations
+11.2.4 557 3 alliances
+11.3 558 elections
+11.3.1 559 3 political candidates
+11.3.2 560 3 political campaigns
+11.3.3 561 3 campaign finance
+11.3.4 562 3 national elections
+11.3.5 563 3 regional elections
+11.3.6 564 3 local elections
+11.3.7 565 3 voting
+11.3.8 566 3 poll
+11.3.9 567 3 european elections
+11.3.10 568 3 primary
+11.4 569 espionage and intelligence
+11.5 570 foreign aid
+11.5.1 571 3 economic sanction
+11.6 572 government
+11.6.1 573 3 civil and public service
+11.6.2 574 3 safety of citizens
+11.6.3 575 3 think tank
+11.6.4 576 3 national government
+11.6.5 577 3 executive government
+11.6.6 578 3 head of state
+11.6.7 579 3 government departments
+11.6.8 580 3 public officials
+11.6.9 581 3 ministers (government)
+11.6.10 582 3 public employees
+11.6.11 583 3 privitisation
+11.6.12 584 3 nationalisation
+11.6.13 585 3 impeachment
+11.7 586 human rights
+11.8 587 local authority
+11.9 588 parliament
+11.9.1 589 3 upper house
+11.9.2 590 3 lower house
+11.10 591 parties and movements
+11.10.1 592 3 non-governmental organisations
+11.11 593 refugee
+11.12 594 regional authority
+11.13 595 state budget and tax
+11.13.1 596 3 public finance
+11.14 597 treaty and international organisation
+11.14.1 598 3 international relations
+11.14.2 599 3 peace relations
+11.14.3 600 3 alliances
+11.15 601 constitution
+11.16 602 interior policy
+11.16.1 603 3 data protection
+11.16.2 604 3 housing and urban planning
+11.16.3 605 3 pension and welfare
+11.16.4 606 3 personal weapon control
+11.16.5 607 3 indigenous people
+11.16.6 608 3 personal data collection
+11.16.7 609 3 planning inquiries
+11.17 610 migration
+11.18 611 citizens inquiries and recall
+11.19 612 referenda
+11.20 613 nuclear policy
+11.21 614 lobbying
+11.22 615 regulatory policy and organisation
+11.23 616 censorship
+11.24 617 politics (general)
+11.24.1 618 3 political systems
+11.24.2 619 3 democracy
+11.24.3 620 3 political development
+11.25 621 freedom of the press
+11.26 622 freedom of relligion
+11.27 623 treaty
+11.28 624 interntional organisation
+
+12 625 1 religion and belief
+12.1 626 cult and sect
+12.2 627 belief (faith)
+12.2.1 628 3 unificationism
+12.2.2 629 3 scientology
+12.3 630 freemasonry
+12.4 631 religion
+2.4.1 632 3 christianity
+2.4.2 633 3 islam
+2.4.3 634 3 judaism
+2.4.4 635 3 hinduism
+12.5 636 church (organisation)
+2.5.1 637 3 religious facilities
+12.6 638 values
+2.6.1 639 3 ethics
+2.6.2 640 3 corrupt practices
+12.7 641 church and state relations
+12.8 642 philosophy
+12.9 643 christianity
+12.9.1 644 3 protestant
+12.9.1 645 3 lutheran
+646 3 reformed
+647 3 anglican
+648 3 methodist
+649 3 baptist
+650 3 mennonite
+651 3 mormon
+652 3 roman catholic
+653 3 old catholic
+654 3 orthodoxy
+655 3 salvation army
+2.10 656 religious festival or holiday
+2.10.1 657 3 christmas
+2.10.2 658 3 easter
+2.10.3 659 3 pentecost
+2.10.4 660 3 ramadan
+2.10.5 661 3 yom kippur
+12.11 662 religious leader
+2.11.1 663 3 pope
+12.12 664 nature religion
+12.13 665 taoism
+12.14 666 shintoism
+12.15 667 sikhism
+12.16 668 jainism
+12.17 669 parsasm
+12.18 670 confucianism
+12.19 671 religious text
+2.19.1 672 3 bible
+2.19.2 673 3 quran
+2.19.3 674 3 torah
+12.20 675 interreligious dialogue
+12.21 676 religious event
+12.21.1 677 3 protestant convention
+12.21.2 678 3 catholic convention
+12.21.3 679 3 ritual
+12.22 680 ecumenism
 ```
