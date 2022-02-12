@@ -19,7 +19,7 @@
 
 The first few numbers in the table below are 1/ dotted decimal 2/ sequential number 3/ level of hierarchy (1,2,3...)
 
-Where do these codes come from? https://cv.iptc.org/newscodes/newsprovider/REUTERS > [drill down](https://cv.iptc.org/newscodes/newsprovider/)
+Where do these codes come from? https://cv.iptc.org/newscodes/newsprovider/REUTERS > [drill down](https://iptc.org/standards/newscodes/groups/)
 
 ```
 dotted_decimal 5-digit category 8-digit code level (1,2,3)
