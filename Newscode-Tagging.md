@@ -14,7 +14,7 @@ The purpose of this page is to provide a broad mapping of newscodes (explained b
 - 12 Religion and Belief #SCUL
 - 13 Science and Technology #TECH
 - 14 Social Issues #SOCI #SWEL
-- 15 Sport
+- 15 Sport #SPRT
 - 16 Unrest, Conflict, and War #MOPS #PTER #PART #PINS
 - 17 Weather #WX #TPHY
 - 18 GEOINT:  #TPHY See: [Geographic Regions](https://github.com/macrobius/KitsapSearch/wiki/Geopolitical-Regions) [Country Codes](https://github.com/macrobius/KitsapSearch/wiki/TAGS-Country-Codes)
