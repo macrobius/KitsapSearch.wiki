@@ -17,7 +17,7 @@
 - 17 Weather
 - 18 GEOINT:  See: [Geographic Regions](https://github.com/macrobius/KitsapSearch/wiki/Geopolitical-Regions) [Country Codes](https://github.com/macrobius/KitsapSearch/wiki/TAGS-Country-Codes)
 
-
+The first few numbers in the table below are 1/ dotted decimal 2/ sequential number 3/ level of hierarchy (1,2,3...)
 
 ```
 dotted_decimal 5-digit category 8-digit code level (1,2,3)
