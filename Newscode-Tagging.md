@@ -26,6 +26,8 @@ Documentation:
 - https://www.iptc.org/std/photometadata/documentation/IPTC-PhotoMetadata-MappingCatToSubjectCodes_1.pdf
 - https://cv.iptc.org/newscodes/subjectcode/
 
+What follows is largely a transcription of 'subjectcode' vocabulary:
+
 ```
 dotted_decimal 5-digit category 8-digit code level (1,2,3)
 GUIDANCE: Levels 1 and 3 are marked; sequence numbers are one per subject.
