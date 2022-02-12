@@ -2,10 +2,10 @@
 - 2 Crime, Law, and Justice #PORS #PINS
 - 3 Disaster and Accident
 - 4 Economy, Business, and Finance #EFIN #ECON
-- 5
-- 6
-- 7
-- 8
+- 5 Education #SEDU
+- 6 Environmental Issue #SENV
+- 7 Health #TBIO #SWEL #SHLH
+- 8 Human Interest
 - 9
 - 10
 - 11
@@ -394,4 +394,130 @@ Company information (4.16) has 50+ data elements related to specifics of a busin
 4.18.1 364 3 institution
 4.19 365 finance (general)
 4.19.1 366 3 money and monetary policy
+
+5 367 1 education
+5.1 368 adult education
+5.2 369 further education
+5.3 370 parent organisation
+5.4 371 preschool
+5.5 372 school
+5.5.1 373 3 elementary schools
+5.5.2 374 3 middle schools
+5.5.3 375 3 high schools
+5.6 376 teachers union
+5.7 377 university
+5.8 378 upbringing
+5.9 379 entrance exam
+5.10 380 teaching and learning
+5.10.1 381 3 students
+5.10.2 382 3 teachers
+5.10.3 383 3 curriculum
+5.10.4 384 3 test / examination
+5.11 385 religious education
+5.11.1 386 3 parochial school
+5.11.2 387 3 seminary
+5.11.3 388 3 yeshiva
+5.11.4 389 3 madrasa
+
+6 390 1 environmental issue
+6.1 391 renewable energy
+6.2 392 conservation
+6.2.1 393 3 endangered species
+6.2.2 394 3 ecosystem
+6.3 395 energy savings
+6.4 396 environmental politics
+6.5 397 environmental pollution
+6.5.1 398 3 air pollution
+6.5.2 399 3 water pollution
+6.6 400 natural resources
+6.6.1 401 3 land resources
+6.6.2 402 3 parks
+6.6.3 403 3 forests
+6.6.4 404 3 wetlands
+6.6.5 405 3 mountains
+6.6.6 406 3 rivers
+6.6.7 407 3 oceans
+6.6.8 408 3 wildlife
+6.6.9 409 3 energy resources
+6.7 410 nature
+6.7.1 411 3 invasive species
+6.8 412 population
+6.9 413 waste
+6.10 414 water
+6.11 415 global warming
+6.12 416 hazardous materials
+6.13 417 environmental cleanup
+
+7 418 1 health
+7.1 419 disease
+7.1.1 420 3 communicable diseases
+7.1.2 421 3 virus diseases
+7.1.3 422 3 AIDS
+7.1.4 423 3 cancer
+7.1.5 424 3 heart disease
+7.1.6 425 3 alzheimer's disease
+7.1.7 426 3 animal diseases
+7.1.8 427 3 plant diseases
+7.1.9 428 3 retrovirus
+7.10 429 epidemic and plague
+7.10.1 430 3 health treatment
+7.10.2 431 3 prescription drugs
+7.10.3 432 3 dietary supplements
+7.10.4 433 3 diet
+7.10.5 434 3 medical procedure / test
+7.10.6 435 3 therapy
+7.11 436 health organisations
+7.12 437 medical research
+7.13 438 medical staff
+7.13.1 439 3 primary care physicians
+7.13.2 440 3 health-worker unions
+7.14 441 medicine
+7.14.1 442 3 herbal
+7.14.2 443 3 holistic
+7.14.3 444 3 western
+7.14.4 445 3 traditional chinese
+7.14.5 446 3 vaccines
+7.15 447 injury
+7.16 448 hospital and clinic
+7.17 449 government health care
+7.17.1 450 3 medicare
+7.17.2 451 3 medicaid
+7.18 452 private health care
+7.19 453 healthcare policy
+17.19.1 454 3 food safety
+7.2 455 medical specialisation
+17.20.1 456 3 geriatrics
+17.20.2 457 3 pediatrics
+17.20.3 458 3 reproduction
+17.20.4 459 3 genetics
+17.20.5 460 3 obstetrics / gynecology
+7.21 461 medical service
+7.22 462 physical fitness
+7.23 463 illness
+17.23.1 464 3 mental illness
+17.23.2 465 3 eating disorder
+17.23.3 466 3 obesity
+7.24 467 medical conditions
+7.25 468 patient
+
+8 469 1 human interest
+8.1 08001 470 animal
+8.2 471 curiosity
+8.3 472 people
+8.3.1 473 3 advice
+8.3.2 474 3 celebrity
+8.3.3 475 3 accomplishment
+8.3.4 476 3 human mishap
+8.3.5 477 3 fortune-telling
+8.4 478 mystery
+8.5 479 society
+8.5.1 480 3 ceremony
+8.5.2 481 3 death
+8.5.3 482 3 funeral
+8.5.4 483 3 estate bestowal
+8.5.5 484 3 memorial
+8.6 485 award and prize
+8.6.1 486 3 record
+8.7 487 imperial and royal matters
+8.8 488 plant
 ```
