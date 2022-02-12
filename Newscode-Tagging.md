@@ -1,3 +1,5 @@
+The purpose of this page is to provide a broad mapping of newscodes (explained below) to the [TAGS system]
+
 - 1 Arts, Culture, and Entertainment #SCUL #SEDU
 - 2 Crime, Law, and Justice #PORS #PINS
 - 3 Disaster and Accident [ Situation Awareness and Incident Response and Management ]
