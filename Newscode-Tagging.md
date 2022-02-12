@@ -1,4 +1,4 @@
-The purpose of this page is to provide a broad mapping of newscodes (explained below) to the [TAGS system]
+The purpose of this page is to provide a broad mapping of newscodes (explained below) to the [TAGS system](https://github.com/macrobius/KitsapSearch/wiki/TAGS)
 
 - 1 Arts, Culture, and Entertainment #SCUL #SEDU
 - 2 Crime, Law, and Justice #PORS #PINS
