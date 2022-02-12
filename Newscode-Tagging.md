@@ -8,14 +8,15 @@
 - 8 Human Interest
 - 9 Labour
 - 10 Lifestyle and Leisure
-- 11 Politics
-- 12 Religion and Belief
-- 13
-- 14
-- 15
-- 16
-- 17
-- 18
+- 11 Politics #PGOV
+- 12 Religion and Belief #SCUL
+- 13 Science and Technology #TECH
+- 14 Social Issues #SOCI #SWEL
+- 15 Sport
+- 16 Unrest, Conflict, and War #MOPS #PTER #PART #PINS
+- 17 Weather
+- 18 GEOINT:  See:
+
 
 
 ```
@@ -717,4 +718,231 @@ GUIDANCE: This topic is also used for Qanon-related and specific materials.
 12.21.2 678 3 catholic convention
 12.21.3 679 3 ritual
 12.22 680 ecumenism
+
+13 681 1 science and technology
+13.1 682 applied science
+13.1.1 683 3 physics
+13.1.2 684 3 chemistry
+13.1.3 685 3 cosmology
+13.1.4 686 3 particle physics
+13.2 687 engieering
+13.2.1 688 3 material science
+13.3 689 human science
+13.3.3 690 3 social sciences
+13.3.4 691 3 history
+13.3.5 692 3 psychology
+13.3.5 693 3 sociology
+13.3.6 694 3 anthropology
+13.4 695 natural science
+13.4.1 696 3 geology
+697 3 paleontology
+698 3 geography
+699 3 botany
+700 3 zoology
+701 3 physiology
+702 3 astronomy
+703 3 biology
+13.5 704 philsophical science
+13.6 705 reseerch
+13.6.1 706 3 survey
+13.7 707 scientific exploration
+13.8 708 space programme
+13.9 709 science (general)
+13.10 710 technology (general)
+13.10.1 711 3 rocketry
+13.10.2 712 3 laser
+13.11 713 standards
+13.12 714 animal science
+13.13 715 micro science
+13.14 716 marine science
+13.15 717 weather science
+13.16 718 electronics
+13.17 719 identification technology
+13.18 720 mathematics
+13.19 721 biotechnology
+13.20 722 agricultural research and technology
+13.21 723 nanotechnology
+13.22 724 IT / Computer Science
+13.23 725 scientific institutions
+
+14 726 1 social issues
+14.1 727 addiction
+14.2 728 charities
+14.3 729 demographics
+14.3.1 730 3 population and census
+14.3.2 731 3 immigrations
+14.3.3 732 3 illegal immigrants
+14.4 733 3 emigrants
+14.5 734 disabled
+14.5.1 735 euthanasia (includes assisted suicide)
+14.5.2 736 3 suicide
+14.6 737 family
+14.6.1 738 3 parent and child
+14.6.2 739 3 adoption
+14.6.3 740 3 marriage
+14.6.4 741 3 divorce
+14.6.5 742 3 sex
+14.6.6 743 3 courtship
+14.7 744 family planning
+14.8 745 health insurance
+14.9 746 minority group
+14.9.1 747 3 gays and lesbianism
+14.9.2 748 3 national or ethnic minority
+14.10 749 pornography
+14.11 750 poverty
+14.12 751 racism
+14.13 752 welfare
+14.14 753 missing person
+14.14.1 754 3 missing due to hostilities
+14.15 755 long term care
+14.16 756 juvenile delinquency
+14.17 757 nuclear radiation victims
+14.18 758 slavery
+14.19 759 abusive behaviour
+14.20 760 death and dying
+14.21 761 people
+14.21.1 762 3 children
+14.21.2 763 3 infants
+14.21.3 764 3 teen-agers
+14.21.4 765 3 adults
+14.21.5 766 3 senior citizens
+14.22 767 social issues (general)
+14.22.1 768 3 social conditions
+14.22.2 769 3 social problems
+14.22.3 770 3 social services
+14.22.4 771 3 death penalty policies
+14.23 772 ordnance clearance
+14.24 773 reconstruction
+
+15 774 1 sport GUIDANCE: Hierarchical codes are not provided for sports. Use number 774 to 872 to tag stories. For non-athletic/competitive sports see 10.1 Games
+775 aero and aviation sport
+776 alpine skiing
+777 american football
+778 archery
+779 athletics track and field
+780 baseball
+781 basketball
+782 biathlon
+783 bobsleigh
+784 bowling
+785 bowls and petanque
+786 boxing
+787 canoeing and kayaking
+788 climbing
+789 cricket
+790 curling
+791 cycling
+792 dancing
+793 diving
+794 equestrian
+795 fencing
+796 field hockey
+797 figure skating
+798 freestyle skiing
+799 golf
+800 gymnastics
+801 handball (team)
+802 horse racing, harness racing
+803 ice hockey
+804 jai alai (pelota)
+805 judo
+806 karate
+807 lacrosse
+808 luge
+809 marathon
+810 modern pentathlon
+811 motor racing
+812 motor rallaying
+813 motorcycling
+814 net ball
+815 nordic skiing
+816 orienteering
+817 polo
+818 rowing
+819 rugby league
+820 rugby union
+821 sailing
+822 shooting
+823 ski jumping
+824 snow boarding
+825 soccer
+826 soft ball
+827 speed skating
+828 speedway
+829 sports organisations
+830 squash
+831 sumo wrestling
+832 surfing
+833 swimming
+834 table tennis
+835 tae kwon do
+836 tennis
+837 triathlon
+838 volleyball
+839 water polo
+840 water skiing
+841 weightlifting
+842 windsurfing
+843 wrestling
+844 sports event
+845 rodeo
+846 mini golf sport
+847 flying disc
+848 floorball
+849 casting
+850 tug-of-war
+851 croquette
+852 dog racing
+853 skeleton
+854 australian rules football
+855 duathlon
+856 hornuss
+857 fist ball
+858 inline skating
+859 grass ski
+860 snowbiking
+861 twirling
+862 kendo
+863 jukendo
+864 naginata
+865 kyudo
+866 kabaddi
+867 sepak takraw
+868 wushu
+869 darts
+870 bodybuilding
+871 sports disciplinary action
+872 sports award
+
+16 873 1 unrest, conflicts and war
+16.1 874 act of terror
+16.2 875 armed conflict
+16.2.1 876 3 revolutions
+16.2.2 877 3 rebellions
+16.2.3 878 3 political dissent
+16.2.4 879 3 religious conflict
+16.2.5 880 3 social conflict
+16.3 881 coup d'etat
+16.4 882 guerilla activity
+16.5 883 bioterrorism
+16.6 884 massacre
+16.6.1 885 3 genocide
+16.7 886 riots
+16.8 887 demonstration
+16.9 888 war
+16.9.1 889 3 civil war
+16.9.2 890 3 international military intervention
+16.9.3 891 3 prisoners and detainees
+16.10 892 conflict (general)
+16.10.1 893 3 peacekeeping force
+16.11 894 crisis
+16.12 895 weaponry
+
+17 896 1 weather
+17.1 897 forecast
+17.2 898 global change
+17.3 899 report
+17.3.1 900 3 weather news
+17.4 901 statistic
+17.5 902 warning
 ```
