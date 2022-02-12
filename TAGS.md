@@ -2,7 +2,7 @@
 
 [Country Codes](https://github.com/macrobius/KitsapSearch/wiki/TAGS-Country-Codes)
 
-[Geopolitical Regions](https://github.com/macrobius/KitsapSearch/wiki/TAGS-Country-Codes)
+[Geopolitical Regions](https://github.com/macrobius/KitsapSearch/wiki/Geopolitical-Regions)
 
 Map these to DIMEFIL, ASCOPE, PESTR (Environmental analysis including PMESII-PT)
 
