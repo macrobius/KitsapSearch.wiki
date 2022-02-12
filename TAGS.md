@@ -1,5 +1,9 @@
 [TAGS Thesaurus TBD] and [TERMDEX](https://github.com/macrobius/KitsapSearch/wiki/TERMDEX)
 
+[Country Codes](https://github.com/macrobius/KitsapSearch/wiki/TAGS-Country-Codes)
+
+[Geopolitical Regions](https://github.com/macrobius/KitsapSearch/wiki/TAGS-Country-Codes)
+
 Map these to DIMEFIL, ASCOPE, PESTR (Environmental analysis including PMESII-PT)
 
 NOTE: Union current practice: https://fam.state.gov/fam/05fah03/05fah030010.html 
