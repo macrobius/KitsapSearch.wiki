@@ -21,6 +21,11 @@ The first few numbers in the table below are 1/ dotted decimal 2/ sequential num
 
 Where do these codes come from? https://cv.iptc.org/newscodes/newsprovider/REUTERS > [drill down](https://iptc.org/standards/newscodes/groups/)
 
+Documentation:
+
+- https://www.iptc.org/std/photometadata/documentation/IPTC-PhotoMetadata-MappingCatToSubjectCodes_1.pdf
+- https://cv.iptc.org/newscodes/subjectcode/
+
 ```
 dotted_decimal 5-digit category 8-digit code level (1,2,3)
 GUIDANCE: Levels 1 and 3 are marked; sequence numbers are one per subject.
