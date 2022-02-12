@@ -14,8 +14,8 @@
 - 14 Social Issues #SOCI #SWEL
 - 15 Sport
 - 16 Unrest, Conflict, and War #MOPS #PTER #PART #PINS
-- 17 Weather
-- 18 GEOINT:  See: [Geographic Regions](https://github.com/macrobius/KitsapSearch/wiki/Geopolitical-Regions) [Country Codes](https://github.com/macrobius/KitsapSearch/wiki/TAGS-Country-Codes)
+- 17 Weather #WX #TPHY
+- 18 GEOINT:  #TPHY See: [Geographic Regions](https://github.com/macrobius/KitsapSearch/wiki/Geopolitical-Regions) [Country Codes](https://github.com/macrobius/KitsapSearch/wiki/TAGS-Country-Codes)
 
 The first few numbers in the table below are 1/ dotted decimal 2/ sequential number 3/ level of hierarchy (1,2,3...)
 
