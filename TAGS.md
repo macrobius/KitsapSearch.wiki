@@ -4,10 +4,11 @@ Map these to DIMEFIL, ASCOPE, PESTR (Environmental analysis including PMESII-PT)
 
 NOTE: Union current practice: https://fam.state.gov/fam/05fah03/05fah030010.html 
 
-https://fam.state.gov/fam/FAM.aspx?ID=05FAH03  [ Handbook ]
-https://fam.state.gov/FAM/05FAH03/05FAH030810.html  [ Termdex ]
-https://fam.state.gov/FAM/05FAH03/05FAH030610.html  [ manual filing ]
+- https://fam.state.gov/fam/FAM.aspx?ID=05FAH03  [ Handbook ]
+- https://fam.state.gov/FAM/05FAH03/05FAH030810.html  [ Termdex ]
+- https://fam.state.gov/FAM/05FAH03/05FAH030610.html  [ manual filing ]
 
+```
 Subject files vs personnel files / case files
 Drawers: date, tags range, classification level
 Files: TAGS field / primary, secondary, tertiary
@@ -143,3 +144,4 @@ TECH Technology
 TPHY Physical Sciences
 TSPA Space Activities
 TGEN Technology and Science - General
+```
