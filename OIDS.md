@@ -169,3 +169,159 @@ Mapping the map (basically typecodes for classification systems)
 22 CHEMICAL
 23 BIOLOGICAL
 24 EPIC CODE (Self-describing data)
+
+-----
+
+Older Map, many broken links
+
+General map:
+
+### What is to be done?
+
+- http://whigdev.com/white/index.php?threads/orthodoxy-romanity-patriarchy-what-is-to-be-done.1087/
+- http://whigdev.com/white/index.php?threads/design-thinking-and-the-five-missions.1309/
+- https://salo-forum.com/index.php?threads/rich-higgins-unconstrained-analytics.8828/
+- http://whigdev.com/forum/viewtopic.php?f=11&t=1434 Event Actors for the Confederacy
+- http://whigdev.com/forum/viewtopic.php?f=24&t=1555&p=9161 Lee Model of National Endstate Strategy
+- http://whigdev.com/forum/viewtopic.php?f=11&t=1567 FAR Scenario Analysis
+- http://whigdev.com/forum/viewtopic.php?f=11&t=1367 Do You Even Govern?
+
+Background: https://www.thefreelibrary.com/Understanding+the+operational+environment%3A+the+expansion+of+DIME.-a0213693824
+
+### Is This An Emergency?
+- http://whigdev.com/forum/viewtopic.php?f=4&t=1681
+- http://whigdev.com/forum/viewtopic.php?f=28&t=3533 Links to Links
+- http://whigdev.com/forum/viewtopic.php?f=28&t=3073 Web Map of the Crust
+(relates purls to object IDs)
+- http://whigdev.com/forum/viewtopic.php?f=28&t=1524 Top Level Map of STI
+- http://whigdev.com/forum/viewtopic.php?f=28&t=156 The White Man's Shorter Almanac
+- http://whigdev.com/forum/viewtopic.php?f=28&t=2884 Almanac Extended Content
+
+Bookstore Drafts
+- http://whigdev.com/forum/viewtopic.php?f=29&t=3550
+
+Course Catalog: http://whigdev.com/forum/viewtopic.php?f=29&t=3620
+Products Catalog: HERE
+
+### Getting Organised
+- http://whigdev.com/forum/viewtopic.php?f=28&t=106
+- http://whigdev.com/white/index.php?threads/qteam17-getting-organised.1189/ QTeam17, Getting Organised
+- http://whigdev.com/sti/claroline/phpbb/viewforum.php?forum=5&cidReset=true&cidReq=L0001 Forum 'Getting Organised'
+
+### Governance
+- http://whigdev.com/forum/viewtopic.php?f=29&t=3607 Goverance
+- http://whigdev.com/forum/viewtopic.php?f=29&t=372 Department Code Names
+- http://whigdev.com/forum/viewtopic.php?f=29&t=210 Confederate Information Standards
+
+### Design
+- http://whigdev.com/forum/viewtopic.php?f=29&t=3602 Top Level Module Design (below, under ontology)
+
+### Subjects
+jefflib, ocw
+- http://whigdev.com/forum/viewtopic.php?f=28&t=3546 Jefferson Library Domain Nodes
+- http://whigdev.com/forum/viewtopic.php?f=28&t=1887 Technical Course Index
+
+## Object IDs (OIDs)
+
+00 ontology
+- http://whigdev.com/forum/viewtopic.php?f=29&t=3602 Toplevel Module Design
+- http://whigdev.com/forum/viewtopic.php?f=29&t=374 Compartments and Codewords
+
+01 TOPIC
+01/01, 01/02 subject (jefflib, ocw)
+01/02 newscategory
+- http://whigdev.com/forum/viewtopic.php?f=28&t=1386 Newscode Tagging
+- http://whigdev.com/forum/viewtopic.php?f=29&t=216 Learning to TAG
+
+02 entity
+person
+- http://whigdev.com/forum/viewtopic.php?f=11&t=2620 The Maltego Files
+- http://whigdev.com/white/index.php?threads/commanders-critical-information-requirements-template.1338/
+
+orgnisation
+- http://whigdev.com/forum/viewtopic.php?f=28&t=610 List of NGOs
+
+03 relation
+- Roles see for now: http://whigdev.com/forum/viewtopic.php?f=29&t=3602
+- permid.org and Open Calais 
+
+04 LINK ITEM
+05 resid [ duplicate of 08? ]
+06 INFO item
+07 VAULT item
+08 RESID (start 1001)
+
+09 LINK CHANNEL
+- http://whigdev.com/forum/viewtopic.php?f=28&t=331 White Channel Directory
+- http://whigdev.com/forum/viewtopic.php?f=28&t=1386 Newscode
+- http://whigdev.com/forum/viewtopic.php?f=29&t=401 Reuters Topic Codes
+- http://whigdev.com/forum/viewtopic.php?f=29&t=216 Learning to TAG
+- Unions TAGS system, 
+- http://whigdev.com/forum/viewtopic.php?f=28&t=1765 Union TAGS Thesaurus
+
+10 WEBSITE
+ 10/01 domain
+ 10/02 website
+- http://whigdev.com/forum/viewtopic.php?f=28&t=1528 Web Directory
+
+11 PURL DOMAIN
+- http://whigdev.com/forum/viewtopic.php?f=28&t=2883
+- http://whigdev.com/forum/viewtopic.php?f=4&t=2822 Publicly Available Purls
+- http://whigdev.com/forum/viewtopic.php?f=28&t=158 Persistent Urls
+
+12 XROOT
+- http://whigdev.com/sti/claroline/phpbb/viewforum.php?forum=54&cidReset=true&cidReq=L4101 Container Registry
+
+13 MANTIS http://whigdev.com/mantis
+
+14 ARCHIVE ABT
+- NSDAP Archives Remembered http://whigdev.com/forum/viewtopic.php?f=29&t=187
+- Do You Even Govern? http://whigdev.com/forum/viewtopic.php?f=29&t=188&p=717
+
+15 CASE NO
+- http://whigdev.com/forum/viewtopic.php?f=28&t=3089
+
+16 DICTIONARY
+17 LANGUAGE
+18 COUNTRY
+
+19 GEOLOC
+- http://whigdev.com/forum/viewtopic.php?f=28&t=159 GEOINT Classification
+- http://whigdev.com/forum/viewtopic.php?f=9&t=1769 GEOINT and the Federal Union
+- need thread on Maidenhead Rectangles, MRGS etc
+
+20 INDUSTRY CODE (NAICS see below, and Reuters Business, still in Spreadsheet)
+21 SIC
+- See SP22 in JDN: http://whigdev.com/forum/viewtopic.php?f=28&t=3546
+
+22 CHEMICAL - W4  in JDN
+23 BIOLOGICAL - W2 in JDN
+- http://whigdev.com/sti/claroline/wiki/page.php?action=show&title=Biological+Taxonomy&wikiId=1&cidReset=true&cidReq=L0001
+
+
+24 KB TYPECODE - GDELT, SUMO/MILO, WordNet, Yago, Cyc, Wolfram, Common Crawl?,
+data.gov? AWS and Azure data sets?
+Event Analysis here
+
+25 EPIC CODE - this relates to WX and self-describing scientific data
+
+Design issue: where do message formats and alerts go?  What about Situation Awareness dashboards as EEIs, TTPs and Tool collections (e.g., OSINT)
+
+Messages: http://whigdev.com/forum/viewtopic.php?f=29&t=1684 RAP Protocol
+
+Data Fusion: http://whigdev.com/forum/viewtopic.php?f=29&t=116 DFCWR
+
+Hypotheses, Evidence, Events, etc. (see 06 INFO Items):
+- http://whigdev.com/forum/viewtopic.php?f=30&t=560
+- http://whigdev.com/forum/viewtopic.php?f=19&t=3582 Evidence Packets for Reconstruction
+
+TTP Map and other maps (ref'd in 'Toplevel STI' thread):
+- http://whigdev.com/sti/claroline/phpbb/viewtopic.php?topic=105&cidReset=true&cidReq=L101
+
+ASCOPE: http://whigdev.com/forum/viewtopic.php?f=29&t=3636
+
+'Search Queries' are rich this way, as well as intent/interest hierarchies
+
+'Capabilities' - Uniform Joint Task List (UJTL) and Preparedness-related
+missions (National Preparedness goals and objectives, capabilities, courses)
+
